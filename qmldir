@@ -1,1 +1,5 @@
 singleton JellyfinState 1.0 JellyfinState.qml
+ConnectionSettings 1.0 ConnectionSettings.qml
+KeybindingsOverlay 1.0 KeybindingsOverlay.qml
+MarqueeLabel 1.0 MarqueeLabel.qml
+MediaList 1.0 MediaList.qml
